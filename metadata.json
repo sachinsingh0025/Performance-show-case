@@ -1,0 +1,5 @@
+{
+  "name": "Performance Optimization Showcase",
+  "description": "An interactive web application demonstrating key frontend performance optimization techniques like lazy loading, code splitting, and caching to improve load times and user experience, guided by principles from tools like Google Lighthouse.",
+  "requestFramePermissions": []
+}
